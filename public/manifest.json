@@ -1,0 +1,92 @@
+{
+  "name": "عرب ستريم - خدمة IPTV العربية",
+  "short_name": "عرب ستريم",
+  "description": "استمتع بآلاف القنوات المباشرة والأفلام والمسلسلات العربية بجودة عالية",
+  "start_url": "https://arabstream.store/",
+  "scope": "https://arabstream.store/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#000000",
+  "theme_color": "#FFD700",
+  "categories": ["entertainment"],
+  "screenshots": [
+    {
+      "src": "/screenshot-1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "/screenshot-2.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "تجربة مجانية",
+      "short_name": "تجربة",
+      "description": "احصل على تجربة مجانية ليوم كامل",
+      "url": "/free-trial",
+      "icons": [
+        {
+          "src": "/icon-free-trial.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "كيفية التشغيل",
+      "short_name": "التشغيل",
+      "description": "اتبع الخطوات البسيطة للتثبيت والتشغيل",
+      "url": "/setup-guide",
+      "icons": [
+        {
+          "src": "/icon-setup.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "share_target": {
+    "action": "/share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url",
+      "files": [
+        {
+          "name": "media",
+          "accept": ["image/*", "video/*"]
+        }
+      ]
+    }
+  }
+}
